@@ -1,7 +1,4 @@
-# 🥬 😌🫸
-
-
-I work at MongoDB.
+# 🥬
 
 **My Languages:** 
 - Java, C, Rust, C#, .NET (❤️)
