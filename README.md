@@ -1,4 +1,4 @@
-# analyzing Kingstowne, VA with geospatial data
+# analyzing urban accessibility of Kingstowne, VA
 
 ## projects
 
