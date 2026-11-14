@@ -6,7 +6,7 @@
 [play all my games here!](https://www.lexaloffle.com/bbs/?uid=151790&mode=posts)
 
 ### made a natural disasters dashboard
-[go.umd.edu/disasteratlas](go.umd.edu/disasteratlas)
+[go.umd.edu/disasteratlas](https://go.umd.edu/disasteratlas)
 
 ## my languages
 - Java, C, Rust, C#, .NET (❤️)
