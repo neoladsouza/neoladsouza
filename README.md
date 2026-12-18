@@ -1,4 +1,4 @@
-# writing about my projects @ my newsletter [neobyte](https://neolauren.substack.com/s/neobyte)
+# writing about my projects @ my newsletter [<neobyte/>](https://neolauren.substack.com/s/neobyte)
 
 ## projects
 - made tiny video games in lua ->
